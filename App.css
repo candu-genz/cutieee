@@ -1,0 +1,101 @@
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+}
+
+.container {
+  height: 100vh;
+  background: linear-gradient(120deg,#fbc2eb,#a6c1ee);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+/* Celebration mode */
+.container.celebrate {
+  background: linear-gradient(120deg,#ff9a9e,#fad0c4,#fbc2eb);
+}
+
+/* Card */
+.card {
+  background: white;
+  padding: 40px;
+  width: 340px;
+  text-align: center;
+  border-radius: 25px;
+  box-shadow: 0 0 40px rgba(255,120,200,0.6);
+}
+
+/* Fade animation */
+.fade {
+  animation: fadeIn 0.8s ease;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* Gif */
+.gif {
+  width: 200px;
+  border-radius: 15px;
+  margin-bottom: 15px;
+}
+
+/* Text */
+h2 {
+  color: #6a4cff;
+  min-height: 60px;
+}
+
+/* Button */
+button {
+  margin-top: 20px;
+  padding: 12px 30px;
+  border-radius: 30px;
+  border: none;
+  background: #ff6f91;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: scale(1.1);
+  background: #ff4f7b;
+}
+
+/* Floating hearts */
+.hearts span {
+  position: absolute;
+  bottom: -20px;
+  font-size: 20px;
+  animation: float 6s linear infinite;
+}
+
+@keyframes float {
+  from {
+    transform: translateY(0);
+    opacity: 1;
+  }
+  to {
+    transform: translateY(-120vh);
+    opacity: 0;
+  }
+}
+
+.hearts span:nth-child(odd) {
+  left: 20%;
+}
+.hearts span:nth-child(even) {
+  left: 70%;
+}
